@@ -12,9 +12,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Expand source archive
         run: |
-          base64 -d source.tar.gz.b64 > /tmp/wander-nyc.tar.gz
+          cat source.part-* source.tar.gz.b64 | base64 -d > /tmp/wander-nyc.tar.gz
+          echo "7f233687244a71c28d0c6ab5c98450c3a71c158f09804fabd16513bcead6e253  /tmp/wander-nyc.tar.gz" | sha256sum -c -
           tar -xzf /tmp/wander-nyc.tar.gz
-          rm source.tar.gz.b64 .github/workflows/import-source.yml
+          rm source.part-* source.tar.gz.b64 .github/workflows/import-source.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
