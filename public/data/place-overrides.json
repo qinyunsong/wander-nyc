@@ -1,0 +1,5580 @@
+{
+  "generatedAt": "2026-11-18",
+  "schemaVersion": 2,
+  "note": "216 个地图来源参考点。地址点、路口点及步道点均非实地 GPS；保留原始地址及独立派发资格。",
+  "license": {
+    "osm": "OpenStreetMap-derived reference data: ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "nyc": "NYC Planning GeoSearch / Property Address Directory, https://geosearch.planninglabs.nyc/attribution",
+    "official": "Official institution reference markers are identified per record."
+  },
+  "overrides": {
+    "MH001": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7045416,
+        "lng": -74.0142564,
+        "kind": "intersection",
+        "label": "Battery Place / State Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Battery Place / State Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/588546891"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.thebattery.org/visit-the-battery/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH002": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7034632,
+        "lng": -74.0167732,
+        "kind": "landmark-path",
+        "label": "Castle Clinton 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Castle Clinton 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/relation/3695755"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/614948498"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.thebattery.org/visit-the-battery/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 0.3 米；未实地测量。"
+      }
+    },
+    "MH003": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7021164,
+        "lng": -74.015114,
+        "kind": "landmark-path",
+        "label": "SeaGlass Carousel 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "SeaGlass Carousel 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/494622097"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1185632956"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.thebattery.org/about-us/seaglass/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 10.2 米；未实地测量。"
+      }
+    },
+    "MH004": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7050778,
+        "lng": -74.0136762,
+        "kind": "landmark-path",
+        "label": "Bowling Green 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Bowling Green 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/112692313"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/109337496"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/bowlinggreen"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 4.8 米；未实地测量。"
+      }
+    },
+    "MH005": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7055641,
+        "lng": -74.0134462,
+        "kind": "landmark",
+        "label": "Charging Bull",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Charging Bull；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/373069793"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "使用同名地标地图节点；名称、街区与原资料一致。"
+      }
+    },
+    "MH006": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7068167,
+        "lng": -74.0107995,
+        "kind": "landmark",
+        "label": "Fearless Girl",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Fearless Girl；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/4757184676"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.ssga.com/us/en/about-us/who-we-serve/fearless-girl"
+          }
+        ],
+        "method": "使用同名地标地图节点；名称、街区与原资料一致。"
+      }
+    },
+    "MH007": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.707195,
+        "lng": -74.011149,
+        "kind": "address",
+        "label": "11 WALL STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "NYSE 建筑门牌参考点；参观外观请到 Broad Street 一侧。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=11+Wall+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:2899；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH008": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.707623,
+        "lng": -74.010765,
+        "kind": "address",
+        "label": "15 PINE STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "采用原资料所列 15 Pine Street 游客入口门牌。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=15+Pine+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nps.gov/feha/planyourvisit/basicinfo.htm"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:4135；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH009": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.708063,
+        "lng": -74.012248,
+        "kind": "address",
+        "label": "89 B'WAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "89 B'WAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=89+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:4276；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH010": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7040261,
+        "lng": -74.0115861,
+        "kind": "intersection",
+        "label": "Stone Street / Broad Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Stone Street / Broad Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42431877"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH011": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.70338,
+        "lng": -74.011332,
+        "kind": "address",
+        "label": "54 PEARL STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "54 PEARL STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=54+Pearl+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.frauncestavernmuseum.org/contact-us"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:721；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH012": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.704083,
+        "lng": -74.013754,
+        "kind": "address",
+        "label": "1 BOWLING GREEN 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1 BOWLING GREEN 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1+Bowling+Green+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://americanindian.si.edu/visit/ny"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:963；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH013": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.706017,
+        "lng": -74.018603,
+        "kind": "address",
+        "label": "36 BATTERY PLACE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "36 BATTERY PLACE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=36+Battery+Pl+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://mjhnyc.org/visitor-information/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:1355；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH014": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.705711,
+        "lng": -74.017478,
+        "kind": "address",
+        "label": "39 BATTERY PLACE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "39 BATTERY PLACE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=39+Battery+Pl+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.skyscraper.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:2431；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH015": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.71146,
+        "lng": -74.012676,
+        "kind": "address",
+        "label": "180 GREENWICH STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "180 Greenwich Street 门牌附近，抵达后进入室外纪念广场。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=180+Greenwich+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.911memorial.org/visit/visitor-information"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:5334；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH016": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.71146,
+        "lng": -74.012676,
+        "kind": "address",
+        "label": "180 GREENWICH STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "博物馆地址参考点，具体入馆入口以现场标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=180+Greenwich+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.911memorial.org/visit/visitor-information"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:5334；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH017": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.713011,
+        "lng": -74.013175,
+        "kind": "address",
+        "label": "117 WEST STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "117 West Street 门牌参考点，寻找 West Plaza 游客入口。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=117+West+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.oneworldobservatory.com/plan-your-visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:5253；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH018": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.711541,
+        "lng": -74.011421,
+        "kind": "address",
+        "label": "185 GREENWICH STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "185 GREENWICH STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=185+Greenwich+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.explorewtc.com/en/local/plan-your-visit/gathering-spaces.html"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:5389；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH019": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.711323,
+        "lng": -74.009196,
+        "kind": "address",
+        "label": "209 BROADWAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "209 BROADWAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=209+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:7203；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH020": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.703236,
+        "lng": -74.00907,
+        "kind": "address",
+        "label": "55 WATER STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "55 Water Street 街面参考点；通过现场扶梯或电梯前往二层。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=55+Water+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://marveldesigns.com/project/the-elevated-acre-at-55-water-st/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:3554；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH021": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7074428,
+        "lng": -74.0040737,
+        "kind": "intersection",
+        "label": "Fulton Street / Water Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Fulton Street / Water Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42440270"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH022": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.705523,
+        "lng": -74.001567,
+        "kind": "address",
+        "label": "89 SOUTH STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "89 SOUTH STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=89+South+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://theseaport.nyc/explore/discover/the-rooftop-at-pier-17/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:6216；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH023": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.706604,
+        "lng": -74.003732,
+        "kind": "address",
+        "label": "12 FULTON STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "12 FULTON STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=12+Fulton+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://southstreetseaportmuseum.org/visit/exhibitions_admissions/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:6260；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH024": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7141733,
+        "lng": -74.0063041,
+        "kind": "intersection",
+        "label": "Broadway / Chambers Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "City Hall Park 的 Broadway / Chambers Street 一侧。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/272195271"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/city-hall-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH025": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.714734,
+        "lng": -74.005141,
+        "kind": "address",
+        "label": "290 BROADWAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "290 BROADWAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=290+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://home.nps.gov/afbg/planyourvisit/basicinfo.htm"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:11479；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH026": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7124569,
+        "lng": -74.0047634,
+        "kind": "landmark-path",
+        "label": "Brooklyn Bridge Promenade 曼哈顿步行入口",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Brooklyn Bridge Promenade 曼哈顿步行入口；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/2350521216"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/32922945"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyc.gov/html/dot/downloads/pdf/brooklyn-bridge-entrance-centre-st-sept2024.pdf"
+          }
+        ],
+        "method": "选取具名步行引道的曼哈顿端节点，排除车辆匝道。"
+      }
+    },
+    "MH027": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.712462,
+        "lng": -74.008139,
+        "kind": "address",
+        "label": "233 BROADWAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "233 BROADWAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=233+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/news/woolworth-building-lobby-tours/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:8875；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH028": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.712633,
+        "lng": -74.012273,
+        "kind": "address",
+        "label": "251 FULTON STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "251 FULTON STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=251+Fulton+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://the-pac-assets.s3.amazonaws.com/uploads/2025/12/PAC-ACC-Access-Guide-12.2-compressed.pdf"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:5398；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH029": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.713995,
+        "lng": -74.015877,
+        "kind": "address",
+        "label": "230 VESEY STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "230 VESEY STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=230+Vesey+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.bfplny.com/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:1463；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH030": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.713995,
+        "lng": -74.015877,
+        "kind": "address",
+        "label": "250 VESEY STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "250 Vesey Street 地址参考点；向西前往 North Cove 滨水步道。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=250+Vesey+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://bpca.ny.gov/places/parks/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:1464；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH031": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.714789,
+        "lng": -74.0161825,
+        "kind": "intersection",
+        "label": "North End Avenue / Vesey Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "North End Avenue / Vesey Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42446854"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://bpca.ny.gov/place/irish-hunger-memorial/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH032": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7177131,
+        "lng": -74.0158742,
+        "kind": "intersection",
+        "label": "River Terrace / Warren Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "River Terrace / Warren Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/5815643319"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://bpca.ny.gov/places/parks/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH033": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7079812,
+        "lng": -74.017713,
+        "kind": "intersection",
+        "label": "South End Avenue / 3rd Place 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "South Cove 公园步道，不采用海湾水面中心。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/272196096"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://bpca.ny.gov/places/parks/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH034": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7053148,
+        "lng": -74.0180957,
+        "kind": "landmark-path",
+        "label": "Wagner Park 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Wagner Park 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1550427699"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1550427698"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://bpca.ny.gov/wagner-park/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 21.9 米；未实地测量。"
+      }
+    },
+    "MH035": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7202263,
+        "lng": -74.0123056,
+        "kind": "intersection",
+        "label": "West Street / North Moore Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "North Moore Street 西端、Pier 25 岸侧入口附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/246891414"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hudsonriverpark.org/the-park/piers-and-places/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH036": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7210846,
+        "lng": -74.0143567,
+        "kind": "landmark-path",
+        "label": "Pier 26 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Pier 26 上的步行通道，不采用水面坐标。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/relation/20784501"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/891134467"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hudsonriverpark.org/the-park/piers-and-places/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 14.9 米；未实地测量。"
+      }
+    },
+    "MH037": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7179989,
+        "lng": -74.0094928,
+        "kind": "intersection",
+        "label": "Staple Street / Jay Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Staple Street / Jay Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42437461"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH038": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.719574,
+        "lng": -74.00662,
+        "kind": "address",
+        "label": "14 NO MOORE STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "14 NO MOORE STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=14+N+Moore+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://downtownny.com/directory/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:14946；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH039": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.723795,
+        "lng": -74.000367,
+        "kind": "intersection",
+        "label": "Greene Street / Spring Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Greene Street / Spring Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42442273"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH040": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.726031,
+        "lng": -73.99986,
+        "kind": "address",
+        "label": "141 WOOSTER STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "141 WOOSTER STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=141+Wooster+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.diaart.org/exhibition/exhibitions-projects/walter-de-maria-the-new-york-earth-room-site/main/110"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:48007；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH041": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.723947,
+        "lng": -74.001874,
+        "kind": "address",
+        "label": "393 WEST B'WAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "393 WEST B'WAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=393+W+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://diaart.org/exhibition/exhibitions-projects/walter-de-maria-the-broken-kilometer-site/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:45660；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH042": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.722454,
+        "lng": -74.002892,
+        "kind": "address",
+        "label": "35 WOOSTER STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "35 WOOSTER STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=35+Wooster+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://drawingcenter.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:44546；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH043": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.721607,
+        "lng": -74.003037,
+        "kind": "address",
+        "label": "26 WOOSTER STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "26 WOOSTER STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=26+Wooster+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.leslielohman.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:18851；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH044": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.72218,
+        "lng": -73.9947361,
+        "kind": "landmark-path",
+        "label": "Elizabeth Street Garden 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Elizabeth Street Garden 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/453461400"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1450959892"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.elizabethstreetgarden.com/visit-contact/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 4.1 米；未实地测量。"
+      }
+    },
+    "MH045": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.72382,
+        "lng": -73.99567,
+        "kind": "address",
+        "label": "263 MULBERRY STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "原资料教堂入口在 Mott Street；本条使用建筑门牌参考点。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=263+Mulberry+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.oldcathedral.org/map-and-directions"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:47579；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH046": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.725363,
+        "lng": -74.000552,
+        "kind": "address",
+        "label": "134 PRINCE STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "134 PRINCE STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=134+Prince+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.mcnallyjackson.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:46739；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH047": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7159216,
+        "lng": -73.9993221,
+        "kind": "intersection",
+        "label": "Mulberry Street / Bayard Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Mulberry Street / Bayard Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/7132405535"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/columbus-park-m015"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH048": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7148262,
+        "lng": -73.9980375,
+        "kind": "intersection",
+        "label": "Doyers Street / Pell Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Doyers Street / Pell Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42446617"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://twobridges.org/programs-and-projects/neighborhood-preservation/chinatown-little-italy-historic-district/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH049": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.714995,
+        "lng": -73.998866,
+        "kind": "intersection",
+        "label": "Mott Street / Pell Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Mott Street / Pell Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42432241"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://twobridges.org/programs-and-projects/neighborhood-preservation/chinatown-little-italy-historic-district/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH050": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.719457,
+        "lng": -73.999085,
+        "kind": "address",
+        "label": "215 CENTER STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "215 CENTER STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=215+Centre+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.mocanyc.org/visit/plan-your-visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:19152；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH051": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7193317,
+        "lng": -73.9973015,
+        "kind": "intersection",
+        "label": "Mulberry Street / Grand Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Mulberry Street / Grand Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42435470"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://twobridges.org/programs-and-projects/neighborhood-preservation/chinatown-little-italy-historic-district/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH052": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7192,
+        "lng": -73.99757,
+        "kind": "address",
+        "label": "151 MULBERRY STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "151 MULBERRY STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=151+Mulberry+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.italianamericanmuseum.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:19290；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH053": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.714737,
+        "lng": -73.993462,
+        "kind": "address",
+        "label": "12 ELDRIDGE STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "12 ELDRIDGE STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=12+Eldridge+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.eldridgestreet.org/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:24587；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH054": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.718804,
+        "lng": -73.990082,
+        "kind": "address",
+        "label": "103 ORCHARD STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "103 ORCHARD STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=103+Orchard+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.tenement.org/plan-a-visit/0/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:36141；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH055": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.722354,
+        "lng": -73.992831,
+        "kind": "address",
+        "label": "235 BOWERY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "235 BOWERY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=235+Bowery+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://newmuseum.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:37301；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH056": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.717928,
+        "lng": -73.988044,
+        "kind": "address",
+        "label": "88 ESSEX STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "88 ESSEX STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=88+Essex+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.essexmarket.nyc/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:28331；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH057": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.722123,
+        "lng": -73.987527,
+        "kind": "address",
+        "label": "205 EAST HOUSTON STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "205 EAST HOUSTON STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=205+E+Houston+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://katzsdelicatessen.com/store-menu"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:35886；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH058": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.720126,
+        "lng": -73.987853,
+        "kind": "address",
+        "label": "108 RIVINGTON STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "108 RIVINGTON STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=108+Rivington+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://economycandy.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:35858；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH059": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.715114,
+        "lng": -73.991174,
+        "kind": "address",
+        "label": "7 LUDLOW STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "7 LUDLOW STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=7+Ludlow+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://metrograph.com/location/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:24750；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH060": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7260512,
+        "lng": -73.9835308,
+        "kind": "intersection",
+        "label": "Avenue A / East 7th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Avenue A / East 7th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42434215"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/tompkins-square-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH061": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7295679,
+        "lng": -73.989905,
+        "kind": "intersection",
+        "label": "Saint Marks Place / 3rd Avenue 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Saint Marks Place / 3rd Avenue 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42434140"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH062": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7298564,
+        "lng": -73.9913946,
+        "kind": "intersection",
+        "label": "Astor Place / Lafayette Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Astor Place 广场路口附近，寻找 Alamo 雕塑。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42439236"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nycgovparks.org/parks/astor-place/monuments"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH063": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.729377,
+        "lng": -73.99043,
+        "kind": "address",
+        "label": "7 EAST 7 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "7 EAST 7 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=7+E+7th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://cooper.edu/contact"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:51576；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH064": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.72767,
+        "lng": -73.99212,
+        "kind": "address",
+        "label": "35 EAST 4 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "采用原资料中 Manuel Plaza 的 35 East 4th Street 入口地址。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=35+East+4th+Street+Manhattan&size=3"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://merchantshouse.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:51553；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH065": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.727675,
+        "lng": -73.989767,
+        "kind": "address",
+        "label": "222 EAST 6 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "222 EAST 6 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=222+E+6th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.ukrainianmuseum.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:42966；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH066": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.730362,
+        "lng": -73.98709,
+        "kind": "address",
+        "label": "131 EAST 10 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "131 EAST 10 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=131+E+10th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.stmarksbowery.org/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:43670；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH067": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7252889,
+        "lng": -73.9779731,
+        "kind": "intersection",
+        "label": "Avenue C / East 9th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Avenue C / East 9th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42449029"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.laplazacultural.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH068": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7252011,
+        "lng": -73.9901455,
+        "kind": "intersection",
+        "label": "2nd Avenue 街面参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "第二大道一侧的街道参考点；墓园通道及开放日期以现场标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/62212952"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/775996460"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.marblecemetery.org/visit"
+          }
+        ],
+        "method": "选取原地址所在街道的已映射节点；未实地复核。"
+      }
+    },
+    "MH069": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7314217,
+        "lng": -73.996981,
+        "kind": "intersection",
+        "label": "5th Avenue / Washington Square North 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Washington Square North / Fifth Avenue 凯旋门入口附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/3584752508"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/washington-square-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH070": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7318643,
+        "lng": -73.9966562,
+        "kind": "intersection",
+        "label": "Washington Mews / 5th Avenue 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Washington Mews / 5th Avenue 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42433354"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyu.edu/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH071": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.734613,
+        "lng": -73.999149,
+        "kind": "address",
+        "label": "425 SIXTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "425 SIXTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=425+Sixth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.loc.gov/pictures/collection/hh/item/ny0431/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:60459；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH072": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7344681,
+        "lng": -73.9994053,
+        "kind": "landmark-path",
+        "label": "Jefferson Market Garden 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Jefferson Market Garden 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/239988120"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/345599205"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.jeffersonmarketgarden.org/visit"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 9.1 米；未实地测量。"
+      }
+    },
+    "MH073": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7335484,
+        "lng": -74.0022298,
+        "kind": "landmark-path",
+        "label": "Stonewall / Christopher Park 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Stonewall / Christopher Park 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/30657456"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/732169629"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nps.gov/ston/planyourvisit/index.htm"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 4.3 米；未实地测量。"
+      }
+    },
+    "MH074": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.732292,
+        "lng": -74.005243,
+        "kind": "address",
+        "label": "90 BEDFORD STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "90 BEDFORD STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=90+Bedford+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:57002；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH075": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.732261,
+        "lng": -74.005838,
+        "kind": "address",
+        "label": "10 GROVE STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "10 Grove Street 门外街道参考点；私人庭院不得擅入。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=10+Grove+Street+Manhattan&size=3"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.villagepreservation.org/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:56665；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH076": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.731267,
+        "lng": -74.005311,
+        "kind": "address",
+        "label": "38 COMMERCE STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "38 COMMERCE STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=38+Commerce+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://cherrylanetheatre.org/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:56561；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH077": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.730202,
+        "lng": -74.000566,
+        "kind": "address",
+        "label": "117 MACDOUGAL STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "117 MACDOUGAL STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=117+MacDougal+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.comedycellar.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:51337；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH078": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.730952,
+        "lng": -74.000633,
+        "kind": "address",
+        "label": "131 WEST 3 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "131 WEST 3 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=131+W+3rd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.bluenotejazz.com/nyc/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:51473；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH079": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.736007,
+        "lng": -74.001692,
+        "kind": "address",
+        "label": "178 SEVENTH AVENUE SOUTH 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "178 SEVENTH AVENUE SOUTH 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=178+Seventh+Ave+S+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://villagevanguard.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:61671；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH080": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7332904,
+        "lng": -74.0124528,
+        "kind": "landmark-path",
+        "label": "Christopher Street Pier 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Christopher Street Pier 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/relation/20780873"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/891757878"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hudsonriverpark.org/restrooms/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 11.7 米；未实地测量。"
+      }
+    },
+    "MH081": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.739636,
+        "lng": -74.008938,
+        "kind": "address",
+        "label": "99 GANSEVOORT STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "99 GANSEVOORT STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=99+Gansevoort+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://whitney.org/Visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:67034；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH082": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7393829,
+        "lng": -74.0080522,
+        "kind": "intersection",
+        "label": "Gansevoort Street / Washington Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Gansevoort / Washington 街面入口附近，按标识上高线。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42455357"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.thehighline.org/visit/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH083": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7477028,
+        "lng": -74.0041638,
+        "kind": "intersection",
+        "label": "West 23rd Street / 10th Avenue 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 23rd / Tenth Avenue 街面入口附近，按标识上高线。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42437914"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.thehighline.org/visit/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH084": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7520747,
+        "lng": -74.0009801,
+        "kind": "intersection",
+        "label": "West 30th Street / 10th Avenue 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 30th / Tenth Avenue 街面入口附近，按标识上高线。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42437693"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.thehighline.org/visit/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH085": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7420347,
+        "lng": -74.0106582,
+        "kind": "landmark-path",
+        "label": "Little Island 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Little Island 公共步道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/833335529"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/975459590"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://littleisland.org/rules-faq/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 5.3 米；未实地测量。"
+      }
+    },
+    "MH086": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7397457,
+        "lng": -74.0107437,
+        "kind": "landmark-path",
+        "label": "Gansevoort Peninsula 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Gansevoort Peninsula 公共步道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/831044452"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1217245482"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hudsonriverpark.org/locations/gansevoort-peninsula/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 24.6 米；未实地测量。"
+      }
+    },
+    "MH087": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.74344,
+        "lng": -74.009904,
+        "kind": "address",
+        "label": "25 ELEVENTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Pier 57 地址参考点；依南门标识前往屋顶。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=25+Eleventh+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://pier57nyc.com/location/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:67401；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH088": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.742563,
+        "lng": -74.006051,
+        "kind": "address",
+        "label": "75 NINTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "75 NINTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=75+Ninth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.chelseamarket.com/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:71659；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH089": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.741604,
+        "lng": -74.005361,
+        "kind": "address",
+        "label": "61 NINTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "61 NINTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=61+Ninth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.starbucksreserve.com/locations/new-york-roastery"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:71639；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH090": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.747907,
+        "lng": -74.006131,
+        "kind": "address",
+        "label": "537 WEST 22 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "537 WEST 22 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=537+W+22nd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://diaart.org/visit/visit-our-locations-sites/dia-chelsea-new-york-united-states/main/chelsea"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:69777；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH091": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.748355,
+        "lng": -74.003684,
+        "kind": "intersection",
+        "label": "West 24th Street / 10th Avenue 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 24th Street / 10th Avenue 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42427483"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH092": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.747283,
+        "lng": -73.994751,
+        "kind": "address",
+        "label": "227 WEST 27 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "227 WEST 27 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=227+W+27th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.fitnyc.edu/museum/visit/index.php"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:79040；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH093": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.74357,
+        "lng": -73.993335,
+        "kind": "address",
+        "label": "119 WEST 23 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "119 WEST 23 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=119+W+23rd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://posterhouse.org/hours-admission-location/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:81847；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH094": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.742223,
+        "lng": -73.998201,
+        "kind": "address",
+        "label": "219 WEST 19 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "219 WEST 19 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=219+W+19th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://newyorklivearts.org/about/visitor-information/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:78063；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH095": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7507498,
+        "lng": -74.0099155,
+        "kind": "landmark-path",
+        "label": "Pier 64 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Pier 64 码头步道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/relation/20781067"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/228996436"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hudsonriverpark.org/the-park/piers-and-places/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 12.5 米；未实地测量。"
+      }
+    },
+    "MH096": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.75327,
+        "lng": -74.00284,
+        "kind": "address",
+        "label": "545 WEST 30 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "545 WEST 30 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=545+W+30th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.theshed.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:70645；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH097": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7537859,
+        "lng": -74.002165,
+        "kind": "landmark-path",
+        "label": "Vessel 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Vessel 地标参考点；登塔条件沿用原资料。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/relation/16231018"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1201126538"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.hudsonyardsnewyork.com/discover/vessel"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 2.3 米；未实地测量。"
+      }
+    },
+    "MH098": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.75351,
+        "lng": -74.000888,
+        "kind": "address",
+        "label": "30 HUDSON YARDS 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Hudson Yards 商场地址参考点；Edge 游客入口位于商场内。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=30+Hudson+Yards+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.hudsonyardsnewyork.com/attractions/edge/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:70649；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH099": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7347875,
+        "lng": -73.9907407,
+        "kind": "intersection",
+        "label": "Broadway / East 14th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Broadway / East 14th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42428493"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/union-square-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH100": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7366941,
+        "lng": -73.9900361,
+        "kind": "landmark",
+        "label": "Union Square Green Market",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Union Square Greenmarket 集市位置；营业日规则沿用原资料。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/1003286805"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://grownyc.org/locations/union-square-greenmarket/"
+          }
+        ],
+        "method": "使用同名地标地图节点；名称、街区与原资料一致。"
+      }
+    },
+    "MH101": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.733199,
+        "lng": -73.990661,
+        "kind": "address",
+        "label": "828 B'WAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "828 B'WAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=828+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyc.gov/site/mome/industries/nyc-bookstores.page"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:54197；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH102": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.740979,
+        "lng": -73.989688,
+        "kind": "address",
+        "label": "175 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "175 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=175+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://flatironnomad.nyc/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:91046；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH103": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7415506,
+        "lng": -73.9895966,
+        "kind": "intersection",
+        "label": "5th Avenue / East 23rd Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "5th Avenue / East 23rd Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42437881"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://madisonsquarepark.org/park/visit/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH104": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.740785,
+        "lng": -73.994916,
+        "kind": "address",
+        "label": "635 SIXTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "635 SIXTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=635+Sixth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://momath.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:81227；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH105": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.738626,
+        "lng": -73.989055,
+        "kind": "address",
+        "label": "28 EAST 20 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "28 EAST 20 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=28+E+20th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://home.nps.gov/thrb/planyourvisit/basicinfo.htm"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:90591；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH106": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.74058,
+        "lng": -73.989852,
+        "kind": "address",
+        "label": "935 BROADWAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "935 BROADWAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=935+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://harrypottershop.com/pages/new-york"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:90984；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH107": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.737639,
+        "lng": -73.9861202,
+        "kind": "intersection",
+        "label": "Gramercy Park South / Irving Place 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Gramercy Park South / Irving Place 公园围栏外，私人公园不进入。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42434360"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH108": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.749302,
+        "lng": -73.981311,
+        "kind": "address",
+        "label": "225 MADISON AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "225 MADISON AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=225+Madison+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.themorgan.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:92585；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH109": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7483045,
+        "lng": -73.9881935,
+        "kind": "intersection",
+        "label": "West 32nd Street / Broadway 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 32nd Street / Broadway 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/6223969260"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH110": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.748441,
+        "lng": -73.985656,
+        "kind": "address",
+        "label": "20 WEST 34 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "帝国大厦门牌参考点；具体游客入口以现场标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=20+W+34th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.esbnyc.com/visit/hours-of-operation"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:88750；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH111": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7587749,
+        "lng": -73.9853242,
+        "kind": "intersection",
+        "label": "Broadway / West 46th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Broadway / West 46th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/6598535184"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.timessquarenyc.org/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH112": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7579142,
+        "lng": -73.9854172,
+        "kind": "intersection",
+        "label": "West 45th Street / Broadway 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 45th Street / Broadway 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/10224032638"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.broadway.org/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH113": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.757676,
+        "lng": -73.984289,
+        "kind": "address",
+        "label": "145 WEST 45 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "145 WEST 45 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=145+W+45th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.themuseumofbroadway.com/plan-your-visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:111277；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH114": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.754842,
+        "lng": -73.984118,
+        "kind": "intersection",
+        "label": "6th Avenue / West 42nd Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "6th Avenue / West 42nd Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42430333"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://bryantpark.org/the-park/hours-and-directions"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH115": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.753202,
+        "lng": -73.98225,
+        "kind": "address",
+        "label": "476 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "476 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=476+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://visitorcenter.nypl.org/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:160851；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH116": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.751713,
+        "lng": -73.981481,
+        "kind": "address",
+        "label": "455 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "455 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=455+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nypl.org/locations/snfl"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:93041；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH117": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.750815,
+        "lng": -73.989078,
+        "kind": "address",
+        "label": "151 WEST 34 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "151 WEST 34 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=151+W+34th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.macys.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:84955；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH118": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.751538,
+        "lng": -73.995854,
+        "kind": "address",
+        "label": "421 EIGHTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "421 EIGHTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=421+Eighth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://moynihantrainhall.nyc/visit/getting-here/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:75412；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH119": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.750518,
+        "lng": -73.993527,
+        "kind": "address",
+        "label": "4 PENNSYLVANIA PLAZA 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "4 PENNSYLVANIA PLAZA 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=4+Pennsylvania+Plaza+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.msg.com/madison-square-garden"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:79537；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH120": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.759149,
+        "lng": -73.979598,
+        "kind": "address",
+        "label": "30 ROCKEFELLER PLAZA 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "30 ROCKEFELLER PLAZA 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=30+Rockefeller+Plaza+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.rockefellercenter.com/magazine/arts-culture/top-of-the-rock/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:163401；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH121": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.759149,
+        "lng": -73.979598,
+        "kind": "address",
+        "label": "30 ROCKEFELLER PLAZA 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Rockefeller Plaza 地址参考点，前往 West 50th Street 游客入口。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=30+Rockefeller+Plaza+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.rockefellercenter.com/magazine/arts-culture/top-of-the-rock/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:163401；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH122": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.760062,
+        "lng": -73.979837,
+        "kind": "address",
+        "label": "1260 AVENUE OF THE AMERICAS 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1260 AVENUE OF THE AMERICAS 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1260+Avenue+of+the+Americas+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.msg.com/radio-city-music-hall"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:163629；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH123": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.761194,
+        "lng": -73.977013,
+        "kind": "address",
+        "label": "11 WEST 53 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "11 WEST 53 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=11+W+53rd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.moma.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:164034；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH124": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.765007,
+        "lng": -73.979914,
+        "kind": "address",
+        "label": "881 SEVENTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "881 SEVENTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=881+Seventh+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://shop.carnegiehall.org/pages/contact-us"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:113296；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH125": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.767389,
+        "lng": -73.981991,
+        "kind": "address",
+        "label": "2 COLUMBUS CIRCLE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "2 COLUMBUS CIRCLE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=2+Columbus+Circle+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://madmuseum.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:122871；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH126": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7643299,
+        "lng": -73.9987098,
+        "kind": "intersection",
+        "label": "12th Avenue / West 46th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Twelfth Avenue / West 46th Street，Pier 86 岸侧游客入口附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42453555"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://intrepidmuseum.org/plan-your-visit/visitor-information/directions"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH127": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7631598,
+        "lng": -73.9997719,
+        "kind": "intersection",
+        "label": "12th Avenue / West 44th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "12th Avenue / West 44th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42443570"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hudsonriverpark.org/restrooms/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH128": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7700919,
+        "lng": -73.9949438,
+        "kind": "intersection",
+        "label": "12th Avenue / West 55th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Twelfth Avenue / West 55th Street 入园点，按标识前往 Pier 97。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/247120348"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hudsonriverpark.org/the-park/piers-and-places/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH129": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.752732,
+        "lng": -73.977218,
+        "kind": "address",
+        "label": "89 EAST 42 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "89 EAST 42 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=89+E+42nd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://grandcentralterminal.com/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:166532；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH130": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.752973,
+        "lng": -73.97855,
+        "kind": "address",
+        "label": "45 EAST 42 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "45 EAST 42 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=45+E+42nd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://summitov.com/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:166003；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH131": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.751647,
+        "lng": -73.975332,
+        "kind": "address",
+        "label": "405 LEXINGTON AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "405 LEXINGTON AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=405+Lexington+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:169630；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH132": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7489671,
+        "lng": -73.9705128,
+        "kind": "intersection",
+        "label": "Tudor City Place 桥面",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Tudor City Place 桥面道路；不要前往下层 42 街隧道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/46469726"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "采用 Tudor City Place 道路节点，未使用下层 East 42nd Street。"
+      }
+    },
+    "MH133": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.749856,
+        "lng": -73.971182,
+        "kind": "address",
+        "label": "320 EAST 43 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "320 EAST 43 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=320+E+43rd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.fordfoundation.org/about/the-ford-foundation-center-for-social-justice/visitor-information/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:176546；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH134": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7513685,
+        "lng": -73.9679588,
+        "kind": "intersection",
+        "label": "1st Avenue / East 46th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "First Avenue / East 46th Street 联合国游客入口附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42434092"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.un.org/visit"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH135": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.752565,
+        "lng": -73.968248,
+        "kind": "address",
+        "label": "333 EAST 47 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "333 EAST 47 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=333+E+47th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://japansociety.org/about/visit-us/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:177251；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH136": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.756197,
+        "lng": -73.969413,
+        "kind": "address",
+        "label": "217 EAST 51 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "217 EAST 51 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=217+E+51st+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://greenacrepark.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:175183；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH137": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.76035,
+        "lng": -73.97508,
+        "kind": "address",
+        "label": "3 EAST 53 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "3 EAST 53 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=3+East+53rd+Street+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.paleypark.org/vistorinfo"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:168164；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH138": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.758553,
+        "lng": -73.97626,
+        "kind": "address",
+        "label": "631 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "631 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=631+Fifth+Avenue+Manhattan&size=3"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.saintpatrickscathedral.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:167648；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH139": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7629723,
+        "lng": -73.9739744,
+        "kind": "intersection",
+        "label": "5th Avenue / East 57th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "5th Avenue / East 57th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42432818"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH140": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.76446,
+        "lng": -73.97449,
+        "kind": "address",
+        "label": "768 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "768 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=768+Fifth+Avenue+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.theplazany.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:165227；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH141": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7573667,
+        "lng": -73.9606728,
+        "kind": "intersection",
+        "label": "Sutton Place South / East 57th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Sutton Place South / East 57th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42432871"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/sutton-place-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH142": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7669333,
+        "lng": -73.9738158,
+        "kind": "landmark-path",
+        "label": "Gapstow Bridge 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Gapstow Bridge 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/gapstow-bridge"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/113049812"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 0.2 米；未实地测量。"
+      }
+    },
+    "MH143": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7676321,
+        "lng": -73.9715391,
+        "kind": "landmark-path",
+        "label": "Central Park Zoo 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "中央公园动物园附近公共步道；具体售票入口按现场标识。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/354587586"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/385446609"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 15.5 米；未实地测量。"
+      }
+    },
+    "MH144": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7679147,
+        "lng": -73.9749735,
+        "kind": "landmark-path",
+        "label": "Wollman Rink 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "溜冰场外围步道；未把冰面中心当作到达点。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/wollman-rink"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/36930573"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://wollmanrinknyc.com/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 44.0 米；未实地测量。"
+      }
+    },
+    "MH145": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7698618,
+        "lng": -73.9751221,
+        "kind": "landmark-path",
+        "label": "Central Park Carousel 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Central Park Carousel 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/carousel"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/427087546"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 13.9 米；未实地测量。"
+      }
+    },
+    "MH146": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7702228,
+        "lng": -73.9724226,
+        "kind": "landmark-path",
+        "label": "The Mall & Literary Walk 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "The Mall & Literary Walk 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/the-mall-literary-walk"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1315433305"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 0.2 米；未实地测量。"
+      }
+    },
+    "MH147": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7729218,
+        "lng": -73.9749597,
+        "kind": "landmark-path",
+        "label": "Sheep Meadow 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Sheep Meadow 边缘步道；草坪季节开放状态另行确认。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/sheep-meadow"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/99463303"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 122.7 米；未实地测量。"
+      }
+    },
+    "MH148": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7738278,
+        "lng": -73.9708047,
+        "kind": "landmark-path",
+        "label": "Bethesda Terrace 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Bethesda Terrace 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/bethesda-terrace"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/44225620"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.centralparknyc.org/restoration/bethesda-fountain-restoration"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 1.2 米；未实地测量。"
+      }
+    },
+    "MH149": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7757592,
+        "lng": -73.9717706,
+        "kind": "landmark-path",
+        "label": "Bow Bridge 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Bow Bridge 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/bow-bridge"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/306771373"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 0.9 米；未实地测量。"
+      }
+    },
+    "MH150": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7747343,
+        "lng": -73.9728885,
+        "kind": "landmark-path",
+        "label": "Cherry Hill 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Cherry Hill 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/cherry-hill"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/426324909"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 14.2 米；未实地测量。"
+      }
+    },
+    "MH151": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7757664,
+        "lng": -73.9751729,
+        "kind": "landmark-path",
+        "label": "Strawberry Fields 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Strawberry Fields 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/strawberry-fields"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/219994609"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 4.1 米；未实地测量。"
+      }
+    },
+    "MH152": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7759305,
+        "lng": -73.9719075,
+        "kind": "landmark-path",
+        "label": "Bow Bridge 北端 / Ramble 入口",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Bow Bridge 北端，沿连接步道进入 Ramble。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/2216963838"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/306771373"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "采用原资料指定 Bow Bridge 北侧入口的桥端步道节点。"
+      }
+    },
+    "MH153": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7750893,
+        "lng": -73.9664674,
+        "kind": "landmark-path",
+        "label": "Alice in Wonderland 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Alice in Wonderland 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/alice-in-wonderland"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/104910785"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 8.3 米；未实地测量。"
+      }
+    },
+    "MH154": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.77408,
+        "lng": -73.9667473,
+        "kind": "landmark-path",
+        "label": "Conservatory Water 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Conservatory Water 岸边步道，不在水面。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/conservatory-water"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/747180774"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.centralparknyc.org/press/central-park-conservancy-announces-major-investment-in-two-of-the-parks-most-iconic-destinations"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 36.6 米；未实地测量。"
+      }
+    },
+    "MH155": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7794779,
+        "lng": -73.9690716,
+        "kind": "landmark-path",
+        "label": "Belvedere Castle 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Belvedere Castle 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/belvedere-castle"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1317000460"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 0.2 米；未实地测量。"
+      }
+    },
+    "MH156": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7797793,
+        "lng": -73.9700504,
+        "kind": "landmark-path",
+        "label": "Shakespeare Garden 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Shakespeare Garden 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/shakespeare-garden"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/319735101"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 3.1 米；未实地测量。"
+      }
+    },
+    "MH157": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7800134,
+        "lng": -73.9681989,
+        "kind": "landmark-path",
+        "label": "Turtle Pond 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Turtle Pond 岸边步道，不在水面。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/turtle-pond"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/37183060"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 50.9 米；未实地测量。"
+      }
+    },
+    "MH158": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7797399,
+        "lng": -73.9654708,
+        "kind": "landmark-path",
+        "label": "Obelisk (Cleopatra's Needle) 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Obelisk (Cleopatra's Needle) 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/obelisk"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/179685273"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 13.6 米；未实地测量。"
+      }
+    },
+    "MH159": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7809871,
+        "lng": -73.9653437,
+        "kind": "landmark-path",
+        "label": "Great Lawn 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Great Lawn 边缘公共步道。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/great-lawn"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/37182194"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 105.3 米；未实地测量。"
+      }
+    },
+    "MH160": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7840871,
+        "lng": -73.9585567,
+        "kind": "intersection",
+        "label": "5th Avenue / East 90th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Fifth Avenue / East 90th Street 入园点附近，入园后前往水库步道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42444809"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH161": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.793608,
+        "lng": -73.951602,
+        "kind": "intersection",
+        "label": "5th Avenue / East 105th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Fifth Avenue / East 105th Street，Vanderbilt Gate 附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42456708"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH162": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7961414,
+        "lng": -73.9518608,
+        "kind": "landmark-path",
+        "label": "Harlem Meer 东侧岸边步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Harlem Meer 东侧岸边步道；不采用湖心。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/harlem-meer"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/104343885"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 63.1 米；未实地测量。"
+      }
+    },
+    "MH163": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7961189,
+        "lng": -73.9614548,
+        "kind": "intersection",
+        "label": "Central Park West / West 103rd Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Central Park West / West 103rd Street 入园点，前往 North Woods。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/7801840675"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH164": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7945092,
+        "lng": -73.9600857,
+        "kind": "landmark-path",
+        "label": "The Pool 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "The Pool 岸边步道，不在水面。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/the-pool"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/857870252"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 17.7 米；未实地测量。"
+      }
+    },
+    "MH165": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7841306,
+        "lng": -73.9687515,
+        "kind": "landmark-path",
+        "label": "Seneca Village Landscape 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Seneca Village Landscape 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "Central Park Conservancy",
+            "url": "https://www.centralparknyc.org/locations/seneca-village-site"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/318328993"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://s3.amazonaws.com/assets.centralparknyc.org/pdfs/maps/CentraPark_AccessMap_202601_508.pdf"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 44.2 米；未实地测量。"
+      }
+    },
+    "MH166": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.772826,
+        "lng": -73.983019,
+        "kind": "address",
+        "label": "10 LINCOLN CTR PLAZA 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "10 LINCOLN CTR PLAZA 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=10+Lincoln+Center+Plaza+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.lincolncenter.org/venue/david-geffen-hall/v/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:140832；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH167": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.773148,
+        "lng": -73.98139,
+        "kind": "address",
+        "label": "2 LINCOLN SQUARE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "2 LINCOLN SQUARE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=2+Lincoln+Square+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://folkartmuseum.org/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:138696；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH168": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.78136,
+        "lng": -73.97406,
+        "kind": "address",
+        "label": "200 CENTRAL PARK WEST 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "200 CENTRAL PARK WEST 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=200+Central+Park+West+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.amnh.org/plan-your-visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:140509；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH169": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.77931,
+        "lng": -73.974266,
+        "kind": "address",
+        "label": "170 CENTRAL PARK WEST 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "170 CENTRAL PARK WEST 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=170+Central+Park+West+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://shop.nyhistory.org/pages/contact-us"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:140445；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH170": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.776785,
+        "lng": -73.975905,
+        "kind": "address",
+        "label": "1 WEST 72 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1 WEST 72 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1+W+72nd+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:139927；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH171": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7781959,
+        "lng": -73.98858,
+        "kind": "intersection",
+        "label": "Riverside Boulevard / West 68th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Riverside Boulevard / West 68th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42437845"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/riversidepark"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH172": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7920196,
+        "lng": -73.9791299,
+        "kind": "landmark-path",
+        "label": "Soldiers' and Sailors' Monument 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Soldiers' and Sailors' Monument 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/270975149"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/704085065"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/riversidepark"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 19.0 米；未实地测量。"
+      }
+    },
+    "MH173": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.792722,
+        "lng": -73.9770873,
+        "kind": "intersection",
+        "label": "Riverside Drive / West 91st Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "官方园艺组织建议的 Riverside Drive / West 91st Street 入口，入园后沿步道到花园。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42441535"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/riversidepark"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH174": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.783893,
+        "lng": -73.9800838,
+        "kind": "intersection",
+        "label": "Broadway / West 79th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Broadway / West 79th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42428653"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyctourism.com/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH175": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.779393,
+        "lng": -73.963409,
+        "kind": "address",
+        "label": "1000 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1000 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1000+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.metmuseum.org/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:134467；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH176": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.771205,
+        "lng": -73.96673,
+        "kind": "address",
+        "label": "1 EAST 70 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1 EAST 70 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1+E+70th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.frick.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:183380；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH177": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.783008,
+        "lng": -73.958886,
+        "kind": "address",
+        "label": "1071 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1071 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1071+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.guggenheim.org/plan-your-visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:206173；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH178": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.781227,
+        "lng": -73.960228,
+        "kind": "address",
+        "label": "1048 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1048 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1048+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.neuegalerie.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:205964；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH179": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.784327,
+        "lng": -73.957762,
+        "kind": "address",
+        "label": "2 EAST 91 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "2 EAST 91 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=2+E+91st+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.cooperhewitt.org/visit/getting-here/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:206391；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH180": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.785413,
+        "lng": -73.957187,
+        "kind": "address",
+        "label": "1109 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1109 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1109+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://thejewishmuseum.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:206572；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH181": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.792426,
+        "lng": -73.95191,
+        "kind": "address",
+        "label": "1220 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1220 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1220+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.mcny.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:218018；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH182": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.793115,
+        "lng": -73.951396,
+        "kind": "address",
+        "label": "1230 FIFTH AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1230 FIFTH AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1230+Fifth+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://elmuseo.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:218113；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH183": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.7748487,
+        "lng": -73.9448444,
+        "kind": "intersection",
+        "label": "East End Avenue / East 86th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "East End Avenue / East 86th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/5163273900"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/carl-schurz-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH184": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.776189,
+        "lng": -73.9438615,
+        "kind": "intersection",
+        "label": "East End Avenue / East 88th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "East End Avenue / East 88th Street，Gracie Mansion 参观入口一侧。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/6352970530"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://historichousetrust.org/houses/gracie-mansion/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH185": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8080645,
+        "lng": -73.9639884,
+        "kind": "intersection",
+        "label": "Broadway / West 116th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "哥大 Broadway / West 116th Street 校门附近，入校后前往 Low Plaza。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/470209120"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://publicsafety.columbia.edu/content/morningside-campus-access-levels"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH186": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.803775,
+        "lng": -73.961788,
+        "kind": "address",
+        "label": "1047 AMSTERDAM AVENUE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "1047 AMSTERDAM AVENUE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=1047+Amsterdam+Ave+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.stjohndivine.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:260468；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH187": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8035179,
+        "lng": -73.9632022,
+        "kind": "landmark-path",
+        "label": "Peace Fountain 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Peace Fountain 附近步道；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/608955193"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1266282720"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.stjohndivine.org/visit"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 12.8 米；未实地测量。"
+      }
+    },
+    "MH188": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.811991,
+        "lng": -73.963033,
+        "kind": "address",
+        "label": "490 RIVERSIDE DRIVE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "490 RIVERSIDE DRIVE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=490+Riverside+Dr+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.trcnyc.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:296250；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH189": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8133622,
+        "lng": -73.9627841,
+        "kind": "landmark-path",
+        "label": "Grant's Tomb 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Grant’s Tomb 外围步道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/1973038018"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/320793540"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nps.gov/gegr/planyourvisit/basicinfo.htm"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 23.7 米；未实地测量。"
+      }
+    },
+    "MH190": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.801112,
+        "lng": -73.9596822,
+        "kind": "intersection",
+        "label": "Manhattan Avenue / West 110th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Morningside Park 东南入口附近，Manhattan Avenue / West 110th Street；此处道路实际名为 Manhattan Avenue。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/12534082095"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/morningside-park/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH191": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8126411,
+        "lng": -73.963002,
+        "kind": "intersection",
+        "label": "Riverside Drive / West 122nd Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Riverside Drive / West 122nd Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/1332860726"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/sakura-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH192": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.810273,
+        "lng": -73.949863,
+        "kind": "address",
+        "label": "253 WEST 125 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "253 WEST 125 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=253+W+125th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.apollotheater.org/visit-the-apollo"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:277685；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH193": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.80823,
+        "lng": -73.94768,
+        "kind": "address",
+        "label": "144 WEST 125 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "144 WEST 125 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=144+W+125th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.studiomuseum.org/visit"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:267119；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH194": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.814681,
+        "lng": -73.940946,
+        "kind": "address",
+        "label": "515 MALCOLM X BOULEVARD 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "515 MALCOLM X BOULEVARD 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=515+Malcolm+X+Blvd+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nypl.org/about/locations/schomburg/contact"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:271901；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH195": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.809886,
+        "lng": -73.943078,
+        "kind": "address",
+        "label": "58 WEST 129 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "58 WEST 129 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=58+W+129th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://jmih.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:233994；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH196": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8025484,
+        "lng": -73.9429883,
+        "kind": "intersection",
+        "label": "Madison Avenue / East 120th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Madison Avenue / East 120th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42443817"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/m058"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH197": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8109749,
+        "lng": -73.9432528,
+        "kind": "intersection",
+        "label": "West 130th Street / Malcolm X Boulevard 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 130th Street / Malcolm X Boulevard 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/3099327945"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyc.gov/site/lpc/index.page"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH198": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8172609,
+        "lng": -73.9423832,
+        "kind": "intersection",
+        "label": "West 138th Street / Adam Clayton Powell Jr. Boulevard 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 138th Street / Adam Clayton Powell Jr. Boulevard 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42435967"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyc.gov/site/lpc/index.page"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH199": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.817116,
+        "lng": -73.948009,
+        "kind": "intersection",
+        "label": "Saint Nicholas Avenue / West 135th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Saint Nicholas Avenue / West 135th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42439588"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/stnicholaspark"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH200": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.821368,
+        "lng": -73.947302,
+        "kind": "address",
+        "label": "414 WEST 141 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "414 WEST 141 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=414+W+141st+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nps.gov/hagr/planyourvisit/index.htm"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:288101；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH201": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8205467,
+        "lng": -73.9492246,
+        "kind": "intersection",
+        "label": "Convent Avenue 校园路段",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Shepard Hall 外侧步道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1436973654"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.ccny.cuny.edu/"
+          }
+        ],
+        "method": "采用原资料 Convent Avenue 上邻近 Shepard Hall 的道路端节点。"
+      }
+    },
+    "MH202": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.833373,
+        "lng": -73.946648,
+        "kind": "address",
+        "label": "613 WEST 155 STREET 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "613 WEST 155 STREET 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=613+W+155th+St+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hispanicsociety.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:333724；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH203": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8328147,
+        "lng": -73.9459388,
+        "kind": "intersection",
+        "label": "Broadway / West 155th Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Broadway / West 155th Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42428956"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://hispanicsociety.org/visit/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH204": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.834471,
+        "lng": -73.938581,
+        "kind": "address",
+        "label": "65 JUMEL TERRACE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "65 JUMEL TERRACE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=65+Jumel+Terrace+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://morrisjumel.org/visit/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:327925；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH205": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8348562,
+        "lng": -73.9397367,
+        "kind": "intersection",
+        "label": "Sylvan Terrace / Saint Nicholas Avenue 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Sylvan Terrace 西端阶梯口附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/9680498867"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.nyc.gov/site/lpc/index.page"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH206": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8423037,
+        "lng": -73.9351235,
+        "kind": "intersection",
+        "label": "West 172nd Street / Amsterdam Avenue 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 172nd Street / Amsterdam Avenue 入园口，按标识前往 High Bridge。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42442722"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/park-features/highbridge-park/planyc"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH207": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8501909,
+        "lng": -73.9468961,
+        "kind": "landmark-path",
+        "label": "Little Red Lighthouse 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Little Red Lighthouse 地面步道；不采用上层 George Washington Bridge 的道路。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/397678729"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/160061993"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/fort-washington-park/highlights/11044"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 9.1 米；未实地测量。"
+      }
+    },
+    "MH208": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8521285,
+        "lng": -73.9378214,
+        "kind": "intersection",
+        "label": "Fort Washington Avenue / West 183rd Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Fort Washington Avenue / West 183rd Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42427196"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/bennett-park"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH209": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.859313,
+        "lng": -73.9342479,
+        "kind": "intersection",
+        "label": "Fort Washington Avenue / Cabrini Boulevard 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Margaret Corbin Circle / Fort Washington Avenue 入园点附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/9338511504"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://forttryonpark.org/visit-and-park-map/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH210": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.860655,
+        "lng": -73.9339236,
+        "kind": "landmark-path",
+        "label": "Heather Garden 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Heather Garden 公共步道。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/relation/13694947"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/320731217"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://forttryonpark.org/sites/heather-garden/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 7.0 米；未实地测量。"
+      }
+    },
+    "MH211": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8617922,
+        "lng": -73.9336083,
+        "kind": "landmark-path",
+        "label": "Linden Terrace 附近步道",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Linden Terrace 高地步行平台附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/1022427093"
+          },
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/way/44164424"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://forttryonpark.org/visit-and-park-map/"
+          }
+        ],
+        "method": "依据具名地标与可步行道路几何确定附近到达点；距参考标点 10.4 米；未实地测量。"
+      }
+    },
+    "MH212": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.864819,
+        "lng": -73.931805,
+        "kind": "address",
+        "label": "99 MARGARET CORBIN DRIVE 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "99 MARGARET CORBIN DRIVE 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=99+Margaret+Corbin+Dr+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://www.metmuseum.org/plan-your-visit/met-cloisters"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:352581；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH213": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.867386,
+        "lng": -73.922889,
+        "kind": "address",
+        "label": "4881 B'WAY 门牌参考点",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "4881 B'WAY 门牌参考点；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "NYC Planning GeoSearch / PAD",
+            "url": "https://geosearch.planninglabs.nyc/v2/search?text=4881+Broadway+Manhattan&size=3&boundary.rect.min_lon=-74.05&boundary.rect.max_lon=-73.9&boundary.rect.min_lat=40.68&boundary.rect.max_lat=40.89"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://dyckmanfarmhouse.org/visit/hours-directions/"
+          }
+        ],
+        "method": "官方地址记录 nycpad:venue:359181；门牌/街名与原资料匹配；坐标是地址参考点，不声明精确入口。"
+      }
+    },
+    "MH214": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.8681187,
+        "lng": -73.9197555,
+        "kind": "intersection",
+        "label": "Broadway / Isham Street 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "Broadway / Isham Street 附近；未实地复核，现场入口及通行条件以标识为准。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42429226"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://6tocelebrate.org/site/isham-park/"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH215": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.873022,
+        "lng": -73.918459,
+        "kind": "intersection",
+        "label": "West 218th Street / Indian Road 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 218th Street / Indian Road 的 Inwood Hill Park 建议入口。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42429709"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/inwoodhillpark"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    },
+    "MH216": {
+      "placeId": null,
+      "placeIdStatus": "none",
+      "entrance": null,
+      "point": {
+        "lat": 40.873022,
+        "lng": -73.918459,
+        "kind": "intersection",
+        "label": "West 218th Street / Indian Road 附近",
+        "checkedAt": "2026-11-18",
+        "verification": "map-sourced",
+        "note": "West 218th Street / Indian Road 的 Muscoota Marsh 岸侧入口附近。",
+        "sources": [
+          {
+            "name": "OpenStreetMap contributors",
+            "url": "https://www.openstreetmap.org/node/42429709"
+          },
+          {
+            "name": "原地点资料来源",
+            "url": "https://nycgovparks.org/parks/inwoodhillpark"
+          }
+        ],
+        "method": "按原资料入口街名匹配 OSM 路口节点；分隔道路使用路口附近节点。"
+      }
+    }
+  }
+}

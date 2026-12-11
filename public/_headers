@@ -1,0 +1,9 @@
+# Netlify 响应头配置
+# config.js 和地点数据不长期缓存：更新 key 或数据后，重新上传即可尽快生效
+/config.js
+  Cache-Control: no-cache
+/data/*
+  Cache-Control: no-cache
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
